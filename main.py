@@ -1,12 +1,14 @@
 """Entry for the make.fun bounty "The Cat Clearly Did Not Knock Over That Mug".
 
-Writes one square 1024x1024 picture to /output/entry.png: a house cat sitting
-calmly beside a freshly knocked-over coffee mug, acting completely innocent.
-The artwork (generated with Muse Image 2) is embedded as base64 in
-entry_image.py, so the run needs nothing outside this repository. The bytes
-are JPEG, which the bounty gate accepts for /output/entry.png alongside PNG;
-JPEG keeps this photographic scene far under the 1 MiB gate at full quality,
-where a lossless PNG of it would not fit.
+Writes one square 1024x1024 picture to /output/entry.png: an orange tabby
+caught red-pawed, one paw still resting on the tipped-over coffee mug,
+coffee spilled across the table with paw prints trailing through it, wearing
+a wide-eyed innocent shock face, as if the mug fell by itself. The artwork,
+generated with Muse Image 2, is embedded as base64 in entry_image.py, so
+the run needs nothing outside
+this repository. The bytes are JPEG, which the bounty gate accepts for
+/output/entry.png alongside PNG; JPEG keeps this photographic scene far
+under the 1 MiB gate at full quality, where a lossless PNG would not fit.
 """
 
 import os
