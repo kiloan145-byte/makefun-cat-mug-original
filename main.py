@@ -1,14 +1,18 @@
-"""Entry for the make.fun bounty "The Cat Clearly Did Not Knock Over That Mug".
+"""Entry for the make.fun bounty "The Cat Clearly Did Not Knock Over
+That Mug" (final rebuild).
 
-Writes one square 1024x1024 picture to /output/entry.png: an orange tabby
-caught red-pawed, one paw still resting on the tipped-over coffee mug,
-coffee spilled across the table with paw prints trailing through it, wearing
-a wide-eyed innocent shock face, as if the mug fell by itself. The artwork,
-generated with Muse Image 2, is embedded as base64 in entry_image.py, so
-the run needs nothing outside
-this repository. The bytes are JPEG, which the bounty gate accepts for
-/output/entry.png alongside PNG; JPEG keeps this photographic scene far
-under the 1 MiB gate at full quality, where a lossless PNG would not fit.
+Writes one square 1024x1024 picture to /output/entry.png: a huge
+orange tabby sits upright against a plain teal background with both
+front paws raised high in an exaggerated "hands up, it wasn't me"
+surrender pose, huge round eyes staring deadpan at the viewer. At
+its feet one bright-red coffee mug lies tipped over beside a single
+small neat coffee puddle. No splash, no paw prints, no clutter --
+the denial is the joke, and raised paws plus tipped red mug read at
+thumbnail size. The artwork, generated with Muse Image 2, is
+embedded as base64 in entry_image.py, so the run needs nothing
+outside this repository. The bytes are JPEG, which the bounty gate
+accepts for /output/entry.png alongside PNG; JPEG keeps this flat
+illustration far under the 1 MiB gate at full quality.
 """
 
 import os
@@ -20,13 +24,16 @@ from entry_image import image_bytes
 
 
 MAX_BYTES = 1024 * 1024  # the bounty gate: at most 1 MiB, 1024x1024
+EXPECTED_BYTES = 77560  # the embedded picture's exact size
 
 
 def checked_image_bytes():
-    """Return the embedded picture, refusing anything the gate would reject."""
+    """Return the embedded picture, refusing anything the gate rejects."""
     data = image_bytes()
-    if not data.startswith((b"\xff\xd8\xff", b"\x89PNG\r\n\x1a\n")):
-        raise ValueError("embedded picture is not a JPEG or PNG")
+    if not data.startswith(b"\xff\xd8\xff"):
+        raise ValueError("embedded picture is not a JPEG")
+    if len(data) != EXPECTED_BYTES:
+        raise ValueError("embedded picture size changed")
     if len(data) > MAX_BYTES:
         raise ValueError("embedded picture is over the 1 MiB gate")
     return data

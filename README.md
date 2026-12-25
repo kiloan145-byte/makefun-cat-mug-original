@@ -5,24 +5,30 @@
 [![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/kiloan145-byte/makefun-cat-mug-original/reward.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
 
 Entry for the [make.fun](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
-bounty "The Cat Clearly Did Not Knock Over That Mug": one square picture of
-an orange tabby caught beside a tipped-over coffee mug, acting innocent.
+bounty "The Cat Clearly Did Not Knock Over That Mug": one square,
+wordless picture of a cat denying everything.
 
-Caught red-pawed: one paw is still resting on the fallen mug, coffee is
-spilled across the table, and a trail of paw prints leads through the spill
-straight back to the culprit — who stares at the viewer with huge round
-eyes and a shocked, blameless expression. The mug clearly fell by itself.
+Hands up. It wasn't me. A huge orange tabby sits upright against a
+plain teal background with both front paws raised high in an
+exaggerated surrender pose, huge round eyes staring deadpan straight
+at the viewer. At its feet, one bright-red coffee mug lies tipped
+over on the table beside a single small, neat coffee puddle. No
+splash, no paw prints, no clutter — the denial is the whole joke,
+and it reads at thumbnail size: raised paws, tipped red mug,
+innocent stare.
 
-The artwork was generated with Muse Image 2 and is embedded in
-`entry_image.py` as base64. Running the entry writes the 1024x1024 picture
-to `/output/entry.png`:
+The artwork was generated with Muse Image 2 (final rebuild: the
+hands-up denial replaces the earlier paw-on-mug scene) and is
+embedded in `entry_image.py` as base64. Running the entry writes the 1024x1024
+picture to `/output/entry.png`:
 
 ```sh
 python3 main.py
 ```
 
-Set `MAKEFUN_OUTPUT_DIR` to write `entry.png` to a different directory
-(used for local testing). Standard library only; no network, no secrets.
+Set `MAKEFUN_OUTPUT_DIR` to write `entry.png` to a different
+directory (used for local testing). Standard library only; no
+network, no secrets.
 
 ## License
 
